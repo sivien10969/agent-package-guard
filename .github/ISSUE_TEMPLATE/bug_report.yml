@@ -1,0 +1,20 @@
+name: Bug report
+description: A command was incorrectly allowed or blocked
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes: {label: Version, placeholder: 0.1.0}
+    validations: {required: true}
+  - type: textarea
+    id: command
+    attributes: {label: Install command, description: Exact command and policy options, with secrets removed.}
+    validations: {required: true}
+  - type: textarea
+    id: expected
+    attributes: {label: Expected decision}
+    validations: {required: true}
+  - type: textarea
+    id: actual
+    attributes: {label: Actual decision and report}
+    validations: {required: true}
