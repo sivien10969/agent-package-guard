@@ -14,6 +14,15 @@ cache file fetched by your own tooling.
 
 ## Quickstart
 
+Published on npm as `agent-package-guard`:
+
+```bash
+npx agent-package-guard check "npm install expres" --format text
+# BLOCK: npm install expres
+```
+
+Or install from source:
+
 ```bash
 git clone https://github.com/sivien10969/agent-package-guard.git
 cd agent-package-guard
